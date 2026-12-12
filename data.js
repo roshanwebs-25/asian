@@ -13,7 +13,7 @@ window.ASFS_DATA = {
     ceo: "Mr. Shreekar Reddy",
     phone: "+91 9392806881",
     email: "admin@asfs.services",
-    website: "https://asfs.services",
+    website: "https://asfs.ltd",
     whatsapp: "+919392806881",
     address:
       "Corporate Office — Hyderabad, Telangana, India",
